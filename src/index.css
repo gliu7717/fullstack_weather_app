@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  /* Set visible size */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  /* Track background */
+  ::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2); /* Dark background for contrast */
+  }
+
+  /* Scrollbar thumb (visible part) */
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.6); /* Light color for contrast */
+    border-radius: 8px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+}
